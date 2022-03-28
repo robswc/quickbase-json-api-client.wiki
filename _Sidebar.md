@@ -8,4 +8,5 @@
 
 ### Helpers
 [Where](https://github.com/robswc/quickbase-json-api-client/wiki/Where)
+
 [FileUpload](https://github.com/robswc/quickbase-json-api-client/wiki/FileUpload)
