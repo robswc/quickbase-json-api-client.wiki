@@ -3,7 +3,6 @@
 
 # Index
 
-***
 
 
 ### Client
@@ -16,7 +15,6 @@
 [Where](https://github.com/robswc/quickbase-json-api-client/wiki/Where)
 
 
-***
 # Quickstart
 
 ## Installation
