@@ -6,6 +6,8 @@
 
 [Insert Records](https://github.com/robswc/quickbase-json-api-client/wiki/Inserting-Updating-Records)
 
+[Downloading Files](https://github.com/robswc/quickbase-json-api-client/wiki/File-Downloading)
+
 ### Helpers
 [Where](https://github.com/robswc/quickbase-json-api-client/wiki/Where)
 
