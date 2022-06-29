@@ -28,3 +28,6 @@ In this example, we use the `Where()` helper.  This can make building complex [Q
 
 The `Where()` helper documentation can be found [here](!https://github.com/robswc/quickbase-json-api-client/wiki/Helper:-Where).
 
+#### Multi-query Feature
+
+<todo>
